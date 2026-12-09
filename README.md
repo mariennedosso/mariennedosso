@@ -1,67 +1,53 @@
 # Hi, I'm Marienne 👋
 
-🎓 Master's student in Data Science | Background in Computer Science
-📊 Turning messy, complex data into models and insights that actually get used
+**Data scientist** · M.S. Data Science candidate at Minnesota State University, Mankato (Jul 2027) · Credit risk, fraud detection & fair lending
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mariennedosso@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marienne-dosso/)
+I build machine learning models, check that they stay accurate **and fair** over time, and turn the results into tools people can use.
 
----
+[🌐 Portfolio](https://mariennedosso.github.io) · [💼 LinkedIn](https://www.linkedin.com/in/marienne-dosso) · [📧 Email](mailto:mariennedosso@gmail.com)
 
-## About Me
-
-- 🔍 Passionate about applying **machine learning, statistical modeling, and data analytics** to real-world problems
-- 🧠 I enjoy the full pipeline — data cleaning, feature engineering, EDA, modeling, and communicating results clearly
-- 📄 Published researcher: my water consumption analytics work appeared in the *International Journal of Science, Engineering and Technology (IJSET)*
-- 🌱 Currently deepening my skills in Deep Learning, MLOps, and cloud technologies for data science
-- 🎯 Looking for opportunities in **Data Science, Machine Learning, and AI** where I can keep learning and build things that matter
+🎯 **Open to data science, analytics and machine learning internships for Summer 2027**, especially in banking, fintech and financial services.
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured work
 
-### 💳 [Credit Risk Prediction](https://github.com/mariennedosso/Credit-Risk-Prediction)
-Machine learning model on the Lending Club dataset to predict borrower default risk — covering data cleaning, feature engineering, EDA, and classification modeling with Python and Scikit-learn.
+### ⚖️ [Fair Today, Fair Tomorrow?](https://github.com/mariennedosso/mortgage-fairness-drift) · Research
+Does an ML mortgage-approval model stay fair after interest rates jump? On **~240K Minnesota HMDA applications**, a frozen XGBoost model kept its accuracy (**AUC 0.76**) while its fairness gap across racial and ethnic groups grew **50%**. A Fairlearn correction cut the gap from 16 to 7 points, wore off over time, and worked again once retrained on recent data.
+`Python` `XGBoost` `Fairlearn` `SHAP` `Streamlit`
 
-### 🩺 [Gestational Diabetes Risk Prediction](https://github.com/mariennedosso/Gestational-Diabetes-Risk-Prediction)
-Binary classification (Logistic Regression, Random Forest) to predict gestational diabetes risk, with a focus on evaluating model performance (ROC-AUC, Precision, Recall, F1) under limited clinical data.
+### 🛡️ [Real-Time E-Commerce Fraud Platform](https://github.com/abdull254/AfriMarket) · Team project
+A streaming platform that scores every transaction as **Approve, Review or Block**. I built the fraud risk models in Spark MLlib: the selected gradient-boosted trees reached **test PR-AUC 0.36** (about 10x the fraud base rate), and the Block tier reached **78% precision**.
+`Kafka` `Hadoop HDFS` `Spark MLlib` `Cassandra` `Docker`
 
-### 💧 [Water Consumption Analytics](https://github.com/mariennedosso/Water-Consumption-Analytics)
-End-to-end predictive analytics system for monitoring water consumption, built with Python, Streamlit, and SQL, including interactive dashboards. Completed during my internship and **published in IJSET**.
+### 💳 [Loan Default Prediction](https://github.com/mariennedosso/Credit-Risk-Prediction) · BuildersLab, team co-lead
+Co-led a 4-person team on **1.35M LendingClub loans**. Removed 44 leakage features, engineered credit risk features, and improved **ROC-AUC from 0.66 to 0.73** across 7 tracked experiments.
+`Python` `LightGBM` `CatBoost` `scikit-learn`
 
+### 💧 [Water Consumption Monitoring Platform](https://github.com/mariennedosso/Water-Consumption-Analytics) · Internship, published
+Built a monitoring platform for SODECI, Côte d'Ivoire's national water company, with role-based dashboards, consumption forecasting and automated leak alerts. **Published in IJSET.**
+`Python` `Streamlit` `SQLAlchemy` `pandas`
 
+### 🩺 [Gestational Diabetes Risk Prediction](https://github.com/mariennedosso/Gestational-Diabetes-Risk-Prediction) · In progress
+A classification pipeline in R on **3,525 patient records**, comparing imputation and feature selection methods. I flagged a suspicious AUC of ~0.98 as a likely dataset limitation instead of reporting it as a result.
+`R` `tidymodels` `glmnet` `mice`
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Skills
 
-| Category | Tools & Technologies |
+| Category | Tools |
 |---|---|
-| **Languages** | Python, SQL, R |
-| **ML & Data Libraries** | Pandas, NumPy, Scikit-learn, Matplotlib |
-| **Dashboards & Apps** | Streamlit |
-| **Tools** | Git, GitHub, Google Colab, Excel |
-| **Core Concepts** | Machine Learning, Data Cleaning, Feature Engineering, EDA, Predictive Modeling, Statistical Analysis |
+| **Languages** | Python, R, SQL, HTML/CSS |
+| **Machine learning** | scikit-learn, XGBoost, LightGBM, CatBoost, Spark MLlib, tidymodels, glmnet |
+| **Responsible ML** | Fairlearn, SHAP, bootstrap confidence intervals, leakage prevention |
+| **Data & big data** | pandas, NumPy, tidyverse, SQLite, MySQL, Cassandra, Kafka, Hadoop HDFS, Spark, Docker |
+| **Apps & visualization** | Streamlit, Matplotlib, seaborn, ggplot2 |
+| **Tools** | Git, GitHub, Jupyter, Google Colab |
+
+## 🌱 Currently learning
+MLOps · Cloud for data science · Deep learning
 
 ---
 
-## 🌱 Currently Learning
-
-`Advanced Machine Learning` · `Deep Learning` · `MLOps` · `Cloud Technologies for Data Science` · `End-to-End Data Science Projects`
-
----
-
-## Outside of Tech
-
-🏊 Swimming · 📚 Reading · 🎓 Mentoring students · 🌍 Exploring new ideas
-
-I believe curiosity, discipline, and continuous learning are the foundation of personal and professional growth.
-
----
-
-## 📫 Let's Connect
-
-- 📧 [mariennedosso@gmail.com](mailto:mariennedosso@gmail.com)
-- 💼 [linkedin.com/in/marienne-dosso](https://www.linkedin.com/in/marienne-dosso/)
-
-⭐ Feel free to explore my repositories — always open to connecting and collaborating!
+🇨🇮 Originally from Côte d'Ivoire · French (native), English (fluent)
