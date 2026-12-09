@@ -6,7 +6,7 @@ I build machine learning models, check that they stay accurate **and fair** over
 
 [🌐 Portfolio](https://mariennedosso.github.io) · [💼 LinkedIn](https://www.linkedin.com/in/marienne-dosso) · [📧 Email](mailto:mariennedosso@gmail.com)
 
-🎯 **Open to data science, analytics and machine learning internships for Summer 2027**, especially in banking, fintech and financial services.
+🎯 **Open to data science, analytics and machine learning internships for Summer 2027**
 
 ---
 
